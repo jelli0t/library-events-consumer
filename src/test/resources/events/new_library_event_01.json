@@ -1,0 +1,9 @@
+{
+  "id": null,
+  "type": "NEW",
+  "book": {
+    "id": 10,
+    "name": "Hidden Potential",
+    "author": "Adam Grant"
+  }
+}

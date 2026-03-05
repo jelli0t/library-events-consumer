@@ -1,0 +1,9 @@
+{
+  "id": null,
+  "type": "UPDATE",
+  "book": {
+    "id": 10,
+    "name": "Hidden Potential V2 (Updated)",
+    "author": "Adam Grant"
+  }
+}
